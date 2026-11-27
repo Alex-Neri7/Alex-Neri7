@@ -1,8 +1,8 @@
 # Hola mi nombre es Alex Neri👋
 
-#####  Ingeniero en Tecnologías de la Información y Comunicación. 
+###  Ingeniero en Tecnologías de la Información y Comunicación. 
 
-<h2><img src="https://github.com/Alex-Neri7/Alex-Neri7/blob/main/assets/gifs/code.gif?raw=true" width="25"> Habilidades</h2>
+<h2><img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="25px"> Habilidades</h2>
 
 <h4>Lenguajes</h4>
 <span> 
@@ -26,7 +26,7 @@
 
 </span>  -->
 
-<h2><img src="https://github.com/Alex-Neri7/Alex-Neri7/blob/main/assets/gifs/learn.gif?raw=true" width="25"> Actualmente </h2>
+<h2><img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3l0cWxnMHdtc2lsYXV5bG9zMmQ5ZHgya3Jrdjc1Zng0a3NlbnRkbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/pGnNhScvs9Udt1WSkA/giphy.gif" width="30px"> Actualmente </h2>
 
 <h4> 🌱 Aprendiendo </h4>
 <span> 
@@ -34,10 +34,10 @@
   <img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
-  <img src="./assets/gifs/contact.gif" width="25px">
+  
 </span>
 
-<h2> <img src="https://github.com/Alex-Neri7/Alex-Neri7/blob/main/assets/gifs/contact.gif?raw=true" width="25">Contacto</h2>
+ <h2> 📫 Contacto</h2>
 <p>
 
 <a href="" target="_blank"><img  alt="linkedin"  src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
